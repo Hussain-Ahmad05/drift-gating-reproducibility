@@ -6,7 +6,6 @@
 > **Anonymous for review** — author information omitted per double-blind policy.
 
 ---
-
 ## 1. Summary
 
 We study whether online cache-policy switching can materially improve on the best single static policy on the same workload. Using an exact Viterbi DP hindsight oracle over 88 traces, 21 replacement policies, 17 online switching controllers (choosing from a 6-policy pool **excluding CAR and SIEVE**), cache capacities from 1% to 50% WSS, five window sizes (W ∈ {5k, 10k, 25k, 50k, 100k}), and nine switch-cost fractions (0–C), we find the independent-replay switching headroom is small in practice once realistic switch costs are applied.
